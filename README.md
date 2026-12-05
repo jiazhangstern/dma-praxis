@@ -9,8 +9,8 @@ This free educational edition works until **June 30, 2027**.
 
 Get the latest version from the **[Releases page](https://github.com/jiazhangstern/dma-praxis/releases/latest)**:
 
-- **Mac:** [DMA-Praxis-0.6.5-for-Mac.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v0.6.5/DMA-Praxis-0.6.5-for-Mac.zip). Unzip it and open the installer inside.
-- **Windows:** [DMA-Praxis-0.6.5-for-Windows.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v0.6.5/DMA-Praxis-0.6.5-for-Windows.zip). Choose Extract All, then open `Install DMA Praxis.cmd` in the
+- **Mac:** [DMA-Praxis-0.7.1-for-Mac-r2.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v0.7.1/DMA-Praxis-0.7.1-for-Mac-r2.zip). Unzip it and open the installer inside.
+- **Windows:** [DMA-Praxis-0.7.1-for-Windows-r2.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v0.7.1/DMA-Praxis-0.7.1-for-Windows-r2.zip). Choose Extract All, then open `Install DMA Praxis.cmd` in the
   extracted folder.
 
 Each zip contains the license and installation instructions.
