@@ -1,7 +1,8 @@
 # Praxis Decision Studio and DMA Praxis
 
 Two Excel add-ins for teaching and learning decision models, for Excel on Mac and Windows. Both are free for
-coursework, self-study, teaching and evaluation through **June 30, 2027**.
+coursework, self-study, teaching and evaluation through **June 30, 2027**. After that date, a license code keeps either
+one working, and the same code works in both.
 
 - **Praxis Decision Studio 1.0.0** adds two tabs to Excel. **DMA Praxis**: simulation, optimization and decision
   trees. **DS Praxis**: data preparation, statistics, charts and machine learning. Its analysis engine is built on
@@ -20,7 +21,7 @@ coursework, self-study, teaching and evaluation through **June 30, 2027**.
 | Download size | Mac 162 MB, Windows 232 MB | Mac 12 MB, Windows 10 MB |
 | Mac | Apple silicon, macOS 14 or later | Apple silicon or Intel, macOS 13.3 or later |
 | Windows | Windows 10 or 11 (x64), Smart App Control off | Windows 10 or 11 (x64) |
-| After June 30, 2027 | Keeps working with a license code | Stops working |
+| After June 30, 2027 | Keeps working with a license code | Keeps working with a license code |
 
 Both need desktop Excel for Microsoft 365 or Office 2021/2024.
 
