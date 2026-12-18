@@ -39,8 +39,8 @@ Studio contains everything in DMA Praxis 0.7.1, and installing it removes DMA Pr
 
 **DMA Praxis 0.7.1** (update of December 18, 2026)
 
-- **Mac:** [DMA-Praxis-0.7.1-for-Mac-r21.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/DMA-Praxis-0.7.1-for-Mac-r21.zip). Unzip it and open the installer inside.
-- **Windows:** [DMA-Praxis-0.7.1-for-Windows-r21.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/DMA-Praxis-0.7.1-for-Windows-r21.zip). Choose Extract All, then open
+- **Mac:** [DMA-Praxis-0.7.1-for-Mac-r22.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/DMA-Praxis-0.7.1-for-Mac-r22.zip). Unzip it and open the installer inside.
+- **Windows:** [DMA-Praxis-0.7.1-for-Windows-r22.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/DMA-Praxis-0.7.1-for-Windows-r22.zip). Choose Extract All, then open
   `Install DMA Praxis.cmd` in the extracted folder.
 
 Each zip contains the license and installation instructions. All downloads are on the
