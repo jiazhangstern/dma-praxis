@@ -1,32 +1,59 @@
 # Praxis Decision Studio and DMA Praxis
 
-Praxis Decision Studio adds two tabs to Microsoft Excel: **DMA Praxis**, for simulation, optimization and decision
-analysis, and **DS Praxis**, for statistics, charts and machine learning. It runs on Excel for Mac and Excel for
-Windows. It is free for teaching and learning through **June 30, 2027**; after that date, a license code keeps it
-working.
+Two Excel add-ins for teaching and learning decision models, for Excel on Mac and Windows. Both are free for
+coursework, self-study, teaching and evaluation through **June 30, 2027**.
 
-DMA Praxis 0.7.1, the simulation and optimization add-in on its own, stays available for Intel Macs and for Windows
-PCs with Smart App Control on. It works until **June 30, 2027**.
+- **Praxis Decision Studio 1.0.0** adds two tabs to Excel. **DMA Praxis**: simulation, optimization and decision
+  trees. **DS Praxis**: data preparation, statistics, charts and machine learning. Its analysis engine is built on
+  Python and its scientific libraries, so it is a larger download. For optimization it can also use Gurobi or COPT,
+  if you have a license for them and have installed them.
+- **DMA Praxis 0.7.1** adds the DMA Praxis tab only: simulation, optimization and decision trees. It does not use
+  Python, so it is a small download. It also runs on Intel Macs and on Windows PCs with Smart App Control on.
+
+## Which one to download
+
+| | Praxis Decision Studio 1.0.0 | DMA Praxis 0.7.1 |
+|---|---|---|
+| Simulation, optimization, decision trees | Yes | Yes |
+| Data preparation, statistics, charts, machine learning | Yes | No |
+| Gurobi or COPT (your own license and installation) | Yes | No |
+| Download size | Mac 162 MB, Windows 232 MB | Mac 12 MB, Windows 10 MB |
+| Mac | Apple silicon, macOS 14 or later | Apple silicon or Intel, macOS 13.3 or later |
+| Windows | Windows 10 or 11 (x64), Smart App Control off | Windows 10 or 11 (x64) |
+| After June 30, 2027 | Keeps working with a license code | Stops working |
+
+Both need desktop Excel for Microsoft 365 or Office 2021/2024.
+
+If you need only simulation, optimization and decision trees, DMA Praxis 0.7.1 is enough. Choose Praxis Decision
+Studio if you also need the data tools, or want to use Gurobi or COPT. Install only one of the two: Praxis Decision
+Studio contains everything in DMA Praxis 0.7.1, and installing it removes DMA Praxis from your computer.
 
 ## Download
 
-Get the latest versions from the **[Releases page](https://github.com/jiazhangstern/dma-praxis/releases/latest)**:
+**Praxis Decision Studio 1.0.0**
 
-Praxis Decision Studio 1.0.0
+- **Mac:** [Praxis-Decision-Studio-1.0.0-for-Mac.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/Praxis-Decision-Studio-1.0.0-for-Mac.zip). Unzip it and open the installer inside.
+- **Windows:** [Praxis-Decision-Studio-1.0.0-for-Windows.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/Praxis-Decision-Studio-1.0.0-for-Windows.zip). Choose Extract All, then open
+  `Install Praxis.cmd` in the extracted folder.
 
-- **Mac** (Apple silicon, macOS 14 or later): [Praxis-Decision-Studio-1.0.0-for-Mac.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v1.0.0/Praxis-Decision-Studio-1.0.0-for-Mac.zip). Unzip it and open the installer inside.
-- **Windows** (Windows 10 or 11, x64): [Praxis-Decision-Studio-1.0.0-for-Windows.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v1.0.0/Praxis-Decision-Studio-1.0.0-for-Windows.zip). Choose Extract All, then open
-  `Install Praxis.cmd` in the extracted folder. On a PC with Smart App Control on, the installer stops without
-  changing anything: use DMA Praxis 0.7.1 there (the Releases page explains why).
+**DMA Praxis 0.7.1** (update of December 18, 2026)
 
-DMA Praxis 0.7.1 (update of December 18, 2026)
+- **Mac:** [DMA-Praxis-0.7.1-for-Mac-r21.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/DMA-Praxis-0.7.1-for-Mac-r21.zip). Unzip it and open the installer inside.
+- **Windows:** [DMA-Praxis-0.7.1-for-Windows-r21.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/DMA-Praxis-0.7.1-for-Windows-r21.zip). Choose Extract All, then open
+  `Install DMA Praxis.cmd` in the extracted folder.
 
-- **Mac** (Apple silicon and Intel): [DMA-Praxis-0.7.1-for-Mac-r21.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v1.0.0/DMA-Praxis-0.7.1-for-Mac-r21.zip). Unzip it and open the installer inside.
-- **Windows:** [DMA-Praxis-0.7.1-for-Windows-r21.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/v1.0.0/DMA-Praxis-0.7.1-for-Windows-r21.zip). Choose Extract All, then open `Install DMA Praxis.cmd` in the
-  extracted folder.
+Each zip contains the license and installation instructions. All downloads are on the
+**[Releases page](https://github.com/jiazhangstern/dma-praxis/releases/latest)**.
 
-Install one of the two products on a computer: Praxis Decision Studio replaces DMA Praxis. Each zip contains the
-license and installation instructions.
+### Windows PCs with Smart App Control
+
+Smart App Control is a security setting of Windows 11. When it is on, Windows blocks program files that are not
+signed and that it does not know yet. The analysis engine of Praxis Decision Studio is built on Python and its
+scientific libraries (NumPy, pandas, scikit-learn and others), which come as hundreds of such files, so on a PC with
+Smart App Control on, Windows would block Praxis Decision Studio. Its installer checks this first: if Smart App
+Control is on, or in evaluation (Windows may turn it on later), the installer stops without changing anything. On
+such a PC, use **DMA Praxis 0.7.1**; it does not depend on those files. You can see the setting in
+**Windows Security > App & browser control > Smart App Control settings**. Leave the setting as it is.
 
 ## Guide and example
 
