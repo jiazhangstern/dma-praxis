@@ -7,7 +7,9 @@ IN BRIEF
 
 DMA Praxis is an Excel add-in and companion app for simulation and
 optimization. Jiawei Zhang offers this proprietary software free of charge
-for education on Mac and Windows. This edition expires on June 30, 2027.
+for education on Mac and Windows. This license ends on June 30, 2027. With
+a license code from the Licensor, DMA Praxis can keep working after that
+date.
 
 Download DMA Praxis only from its official download page,
 https://github.com/jiazhangstern/dma-praxis. You may share the link to
@@ -96,10 +98,12 @@ models, and results.
 4. Duration
 
 This license ends on June 30, 2027, unless the Licensor extends it in
-writing. An extension may require a newer release. When the installed
-edition expires, DMA Praxis commands stop working and PX formulas may
-return #N/A on recalculation. Before expiration, save any results you need
-in a form you can read without the add-in.
+writing. A license code from the Licensor that keeps DMA Praxis working
+after that date is such an extension. An extension may require a newer
+release. When the installed edition expires and no license code is in
+force, DMA Praxis commands stop working and PX formulas may return #N/A on
+recalculation. Before expiration, save any results you need in a form you
+can read without the add-in.
 
 Your license also ends if you uninstall the Software or breach this
 agreement. When your license ends, stop using and sharing the Software
