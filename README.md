@@ -43,6 +43,10 @@ Studio contains everything in DMA Praxis 0.7.1, and installing it removes DMA Pr
 - **Windows:** [DMA-Praxis-0.7.1-for-Windows-r22.zip](https://github.com/jiazhangstern/dma-praxis/releases/download/release-2026-12-18/DMA-Praxis-0.7.1-for-Windows-r22.zip). Choose Extract All, then open
   `Install DMA Praxis.cmd` in the extracted folder.
 
+On Windows, extract the zip into your Downloads folder: Extract All fails when the folder's path is long. When you
+open the `.cmd` file, Windows may warn that its publisher is unknown, because a `.cmd` file cannot carry a signature;
+choose **Run**. Praxis.exe and the Excel add-in inside are signed by Jiawei Zhang.
+
 Each zip contains the license and installation instructions. All downloads are on the
 **[Releases page](https://github.com/jiazhangstern/dma-praxis/releases/latest)**.
 
